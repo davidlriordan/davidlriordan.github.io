@@ -23,96 +23,73 @@
 
 <body onload="updateGallery(); loop()">
     <!-- Navbar -->
-    <ul>
-        <li><a href="index.html" class="active ">Home</a></li>
-        <!--<li><a href="gec.html">Galactic Expansion Company</a></li>-->
-        <!--<li><a href="qe.html">Questionable Ethics</a></li>-->
-        <li><a href="qs.html">Questionable Skies</a></li>
+    <ul class="navbar">
+        <li class="navbar"><a href="index.html" class="active navbar">Portfolio</a></li>
+        <li class="navbar"><a href="https://www.linkedin.com/in/david-riordan-1794963b8/" class="navbar">LinkedIn</a></li>
+        <li class="navbar"><a href="https://github.com/davidlriordan" class="navbar">Github</a></li>
+        <!--<li><a href="qs.html">Questionable Skies</a></li>
         <li><a href="chess2.html">Chess 2</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html">Contact</a></li>-->
     </ul>
     <!-- offset site contents to fit with the navbar -->
 
     <div style="padding:20px; padding-top:30px; padding-bottom: 0px;">
-        <h1 style="text-align: center;">Home</h1>
-
-        <p>
-            Welcome to my website. Here you can explore and learn about my games,
-            get news about my games and find out how to contact me. Use the navigation
-            bar at the top or the exploration area below to navigate.
-        </p>
+        <h1 style="text-align: center;">My Portfolio</h1>
     </div>
-    <!--
-    <div class="info gec-background fw" style="margin-top:15px">
-        <div class="inside" style="padding-left:15px">
-            <h2 style="margin: 0; text-align: left; filter: none" class="inline-text">Galactic Expansion Company</h2>
-            <p style="margin: 0;" class="inline-text">Explore, conquer and expand into the galaxy, and turn a profit
-                doing it.
-
-                <span><a href="gec.html" class="inline-button">Go
-                        <span class="go-button material-symbols-outlined"
-                            style="font-size: var(--main-font-size)">arrow_forward</span>
-                    </a></span>
-            </p>
-        </div>
-    </div>
-    -->
-    <!--<div class="info qe-background fw" style="margin-top:15px">
-        <div class="inside" style="padding-left:15px">
-            <h2 style="margin: 0; text-align: left; filter: none" class="inline-text">Questionable Ethics</h2>
-            <p style="margin: 0;" class="inline-text">Exploit the environment around you to create the ultimate factory. No ethics questioned.
-
-                <span><a href="qe.html" class="inline-button">Go
-                        <span class="go-button material-symbols-outlined"
-                            style="font-size: var(--main-font-size)">arrow_forward</span>
-                    </a></span>
-            </p>
-        </div>
-    </div>-->
     <div class="info qs-background fw" style="margin-top:15px">
-        <div class="inside" style="padding-left:15px">
-            <h2 style="margin: 0; text-align: left; filter: none" class="inline-text">Questionable Skies</h2>
-            <p style="margin: 0;" class="inline-text">Create a new world around you, and use machines to do it for you.
-
-                <span><a href="qs.html" class="inline-button">Go
+        <div class="inside" style="padding-left:15px;">
+            <h2 style="margin: 0; text-align: left; filter: none" class="inline-text">Multithreaded Minecraft-style Chunk Generation (Unity 6)</h2>
+            <div style="display: flex;">
+                <img src="meshing.png" style="width: 33%; height: fit-content; padding-top: 12px; align-self: center;"></img>
+                <ul style="align-self: center; padding-left: 50px;">
+                    <li class="bullet"><p>Generates and loads 4096 chunks at once (16x more than regular Minecraft!)</p></li>
+                    <li class="bullet"><p>Uses Greedy Meshing to reduce geometry complexity and vertex counts by up to 90% per chunk</p></li>
+                    <li class="bullet"><p>Implements C# Jobs, Burst, and a data-oriented design for high performance</p></li>
+                    <li class="bullet"><p>Supports the URP and HDRP graphics pipelines and Unity Physics</p></li>
+                    <li class="bullet"><p>Fully multithreaded</p></li>
+                    <li class="bullet"><p>Source code available on GitHub                
+                        <span><a href="https://github.com/davidlriordan/MultithreadedChunkGeneration" class="inline-button">Go
                         <span class="go-button material-symbols-outlined"
-                            style="font-size: var(--main-font-size)">arrow_forward</span>
-                    </a></span>
-            </p>
+                        style="font-size: var(--main-font-size)">arrow_forward</span>
+                        </a></span>
+                    </p></li>
+                </ul>
+                    
+            </div>
         </div>
     </div>
-    <div class="info chess2-background fw" style="margin-top:15px">
-        <div class="inside" style="padding-left:15px">
-            <h2 style="margin: 0; text-align: left; filter: none" class="inline-text">Chess 2</h2>
-            <p style="margin: 0;" class="inline-text">The long awaited sequel to Chess is here!
 
-                <span><a href="chess2.html" class="inline-button">Go
+    <div class="info qs-background fw" style="margin-top:15px">
+        <div class="inside" style="padding-left:15px;">
+            <h2 style="margin: 0; text-align: left; filter: none" class="inline-text">3D Graphics Engine (C++, OpenGL)</h2>
+            <div style="display: flex;">
+                <img src="engine.png" style="width: 33%; height: fit-content; padding-top: 12px; align-self: center;"></img>
+                <ul style="align-self: center; padding-left: 50px;">
+                    <li class="bullet"><p>Supports Forward and Deferred Rendering + Transparency Support</p></li>
+                    <li class="bullet"><p>Automatic Object Batching</p></li>
+                    <li class="bullet"><p>Multiple Directional Lights and Shadow Sources, with Soft Shadows</p></li>
+                    <li class="bullet"><p>Supports Compute Shaders with built-in GPU-accelerated Particle Systems</p></li>
+                    <li class="bullet"><p>Extendible Component-based Architecture (support for game logic)</p></li>
+                    <li class="bullet"><p>Integrated Dear ImGui</p></li>
+                    <li class="bullet"><p>Source code and Release Build available on GitHub                
+                        <span><a href="https://github.com/davidlriordan/3DGraphicsEngine" class="inline-button">Go
                         <span class="go-button material-symbols-outlined"
-                            style="font-size: var(--main-font-size)">arrow_forward</span>
-                    </a></span>
-            </p>
+                        style="font-size: var(--main-font-size)">arrow_forward</span>
+                        </a></span>
+                    </p></li>
+                </ul>
+                    
+            </div>
         </div>
     </div>
-    <div class="contact fw" style="margin-top:15px;">
-        <div style="padding-left:15px; padding-top: 10px; padding-bottom: 10px;">
-            <h2 style="margin: 0; text-align: left" class="inline-text">Contact Me</h2>
-            <p style="margin: 0;" class="inline-text">Here are my contact details.
-
-                <span><a href="contact.html" class="inline-button">Go
-                        <span class="go-button material-symbols-outlined"
-                            style="font-size: var(--main-font-size)">arrow_forward</span>
-                    </a></span>
-
-            </p>
-        </div>
-    </div>
-    <div style="padding:20px; padding-top:0px; padding-bottom: 40px; max-width: 1000px; max-height:562px; margin:auto;">
+    
+    <!--<div style="padding:20px; padding-top:0px; padding-bottom: 40px; max-width: 1000px; max-height:562px; margin:auto;">
         <h1 style="text-align: center;">Gallery</h1>
 
-        <!-- Slideshow container -->
+        <-- Slideshow container
         <div class="slideshow-container">
 
-            <!-- Full-width images with number and caption text -->
+            <!-- Full-width images with number and caption text
             <div class="slides fade">
                 <img src="chess2-background.png" style="width:100%">
             </div>
@@ -125,17 +102,17 @@
                 <img src="setting-route.png" style="width:100%">
             </div>
 
-            <!-- Next and previous buttons -->
+            <!-- Next and previous buttons
             <a class="previous-button" onclick="plusSlides(-1)"><span class="previous-button-span material-symbols-outlined">chevron_left</span></a>
             <a class="next-button" onclick="plusSlides(1)"><span class="next-button-span material-symbols-outlined">chevron_right</span></a>
         </div>
         <br>
 
-        <!-- The dots/circles -->
+        <!-- The dots/circles
         <div style="text-align:center">
             <span class="dot" onclick="currentSlide(1)"></span>
             <span class="dot" onclick="currentSlide(2)"></span>
             <span class="dot" onclick="currentSlide(3)"></span>
         </div>
-    </div>
+    </div> -->
 </body>

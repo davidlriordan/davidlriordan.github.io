@@ -6,19 +6,24 @@
 .fw {
     box-shadow: none;
     transition-property: all;
-    transition-duration: 0.5s;
+    transition-duration: 0.2s;
+    transition-timing-function:ease;
     bottom:0px;
 }
 
 /* hover and float when cursor hovers */
-.fw:hover {
+/*.fw:hover {
     box-shadow: 5px 5px 12px black;
     transition-property: all;
-    transition-duration: 0.5s;
-    transition-timing-function:ease-in-out;
+    transition-duration: 0.2s;
+    transition-timing-function:ease;
     bottom: 5px;
 
     font-size: 18px;
+}*/
+
+.bullet {
+    color: var(--text-color);
 }
 
 /* apply text size to headers */
@@ -131,12 +136,13 @@
     padding: 0;
     padding-bottom: 5px;
     margin: 0;
+    /*padding-left: 32px;*/
 
     width: 100%;
     left: 0;
     right: 0;
 
-    background-color: #415A77;
+    background-color: #374b62;
     border: 1px solid;
     border-image: linear-gradient(to right, #778DA9, #E0E1DD, #778DA9) 1;
 
@@ -240,9 +246,10 @@
 }
 
 .inline-button {
-    background-color: #778DA9;
+    background-color: #5b6e87;
     border: 1px solid;
 
+    margin-left: 4px;
     padding: 4px 2px;
 
     /* Text variables */

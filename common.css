@@ -62,7 +62,7 @@ p {
 }
 
 /* navbar style */
-ul {
+ul.navbar{
     list-style-type: none;
     margin: 0;
     padding: 0;
@@ -81,11 +81,11 @@ ul {
 
 /* set navbar content styles */
 
-li {
+li.navbar{
     float: left;
 }
 
-li a {
+li a.navbar{
     display: block;
     padding-left: 12px;
     padding-right: 12px;
@@ -107,7 +107,7 @@ li a {
 }
 
 /* set navbar hover style */
-li a:hover:not(.active, .buy-button, .buy-button-text, .curse-button) {
+li a.navbar:hover:not(.active, .buy-button, .buy-button-text, .curse-button) {
     transition: 0.3s;
     background-color: var(--foreground-element-color);
 
@@ -140,10 +140,10 @@ a {
     */
 
     --black-color: #0D1B2A;
-    --background-color: #1B263B;
+    --background-color: #262f44;
     --foreground-element-color: #415A77;
     --foreground-contrast-color: #778DA9;
-    --button-hover-color: #99acc5;
+    --button-hover-color: #798da9;
     --text-color: #E0E1DD;
 
     /* Fonts */
